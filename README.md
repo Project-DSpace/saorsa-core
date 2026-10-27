@@ -1,5 +1,13 @@
 # Saorsa Core
 
+> **This is a mirror** of [WithAutonomi/saorsa-core](https://github.com/WithAutonomi/saorsa-core)
+> (MIT OR Apache-2.0), kept so that
+> [darwin-node](https://github.com/Project-DSpace/darwin-node) still builds if
+> upstream's history changes. darwin-node builds against the commit tagged
+> `darwin-node-pin-*`. Development happens upstream. The rest of this README
+> is upstream's, and its badges show upstream's builds. To report a
+> vulnerability, see [SECURITY.md](SECURITY.md).
+
 [![CI](https://github.com/WithAutonomi/saorsa-core/actions/workflows/rust.yml/badge.svg)](https://github.com/WithAutonomi/saorsa-core/actions/workflows/rust.yml)
 [![Crates.io](https://img.shields.io/crates/v/saorsa-core.svg)](https://crates.io/crates/saorsa-core)
 [![Documentation](https://docs.rs/saorsa-core/badge.svg)](https://docs.rs/saorsa-core)
